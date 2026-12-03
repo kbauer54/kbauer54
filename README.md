@@ -6,7 +6,9 @@ Early-career software engineer focused on full-stack development and database sy
 
 ## Skills
 
-**Languages:** Proficient In: Python, Rust, Jave, SQL Familiar With: PHP, HTML/CSS, JavaScript  
+**Languages:** 
+Proficient: Python, Rust, Java, SQL 
+Familiar: PHP, HTML/CSS, JavaScript  
 **Databases:** MySQL, schema design, normalization, ERD modeling  
 **Tools:** Git, VS Code, TablePlus, MySQL Workbench, Apache, Railway, draw.io, IntelliJ, PyCharm
 
