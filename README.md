@@ -1,6 +1,6 @@
 # Hi, I'm Kolbe 👋
 
-Computer Science student at Winona State University with a focus on full-stack development and database systems. I enjoy building things that solve real problems and am always looking to learn something new.
+Early-career software engineer focused on full-stack development and database systems. I enjoy building practical software, solving real problems, and continuing to grow as an engineer.
 
 ---
 
